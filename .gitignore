@@ -1,0 +1,34 @@
+# Compiled Object Files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Executables
+*.out
+*.exe
+*.app
+a.out
+Myexe
+myexe
+
+# Debug Symbols
+*.dSYM/
+*.pdb
+*.ilk
+
+# Libraries
+*.a
+*.so
+*.dylib
+*.dll
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS Metadata
+.DS_Store
